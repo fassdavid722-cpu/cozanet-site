@@ -42,8 +42,8 @@ export const settlementRails: SettlementRail[] = [
   {
     name: 'MST Blockchain',
     shortName: 'MST',
-    status: 'live',
-    statusLabel: 'Live (mainnet)',
+    status: 'integration_in_progress',
+    statusLabel: 'Integrated',
     description: 'MST rail live on mainnet. Dollar settlement on MST uses USDC.e, a bridged USDC issued by Onestable Limited — not native Circle USDC.',
   },
   {

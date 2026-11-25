@@ -8,9 +8,9 @@ export default function StellarSection() {
       <div className="max-w-content mx-auto px-6">
         {/* Expanding AEGIS to Stellar */}
         <SectionHeader
-          label="Expansion"
-          headline="Expanding AEGIS to Stellar."
-          description="Stellar is now a live settlement and payment rail in AEGIS, with an initial focus on stablecoin and payment infrastructure."
+          label="Wallet support"
+          headline="Stellar wallet support is preserved."
+          description="Stellar is not currently in the smart router. Settlement routing runs on BNB Chain and MST Blockchain; Stellar derivation, wallets and USDC balances are kept."
         />
 
         <div className="grid md:grid-cols-2 gap-6 mt-16 max-w-[800px]">
@@ -21,9 +21,9 @@ export default function StellarSection() {
               </div>
               <h4 className="text-h4 text-coz-black mb-2">Preserving existing architecture</h4>
               <p className="text-[1rem] text-coz-slate leading-relaxed">
-                AEGIS routes supported settlement flows through
-                Stellar while preserving its existing identity, wallet, authorization, transaction
-                and smart-routing architecture.
+                Stellar wallets keep their deterministic derivation and signing through the
+                Protected Wallet Service, alongside the existing identity, authorization and
+                smart-routing architecture.
               </p>
             </div>
           </ScrollReveal>

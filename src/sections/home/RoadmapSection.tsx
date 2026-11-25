@@ -20,7 +20,7 @@ const milestones = [
   {
     quarter: 'Q3 2025',
     title: 'Multi-Rail Settlement',
-    description: 'Multi-rail settlement architecture. BNB Smart Chain and Stellar rails live in production.',
+    description: 'Multi-rail settlement architecture. BNB Smart Chain and MST Blockchain rails live in production.',
     status: 'Completed',
     statusColor: 'bg-green-50 text-green-700',
   },

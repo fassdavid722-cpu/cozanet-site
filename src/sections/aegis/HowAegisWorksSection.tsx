@@ -58,10 +58,10 @@ export default function HowAegisWorksSection() {
         </div>
         <ScrollReveal delay={0.2}>
           <p className="text-[0.875rem] text-coz-slate mt-8 max-w-[680px]">
-            BNB Smart Chain and Stellar are the live production rails today — Stellar through the
-            Protected Wallet Service’s deterministic derivation and in-memory signing.
-            Circle Arc / USDC is architecture-planned. Fee and routing behavior applies to
-            supported rails as each becomes live.
+            BNB Smart Chain and MST Blockchain are the live production rails today — MST on
+            mainnet (chain ID 4646). Stellar wallet derivation and in-memory signing are retained,
+            but Stellar is not in the Smart Router. Circle Arc / USDC is architecture-planned.
+            Fee and routing behavior applies to supported rails as each becomes live.
           </p>
         </ScrollReveal>
       </div>

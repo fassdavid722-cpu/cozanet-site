@@ -41,7 +41,7 @@ const CONTENT = {
     <p>Cozanet builds the products, platforms, and protocols that power intelligent software, financial infrastructure, and automation across the global digital economy. Our products span AI, automation, and developer tools — starting with ${a('/aegis', 'AEGIS')}, our financial operating system moving money across Africa's crypto, bank, and mobile money rails.</p>
     <h2>Products</h2>
     <ul>
-      <li><strong>AEGIS</strong> — a financial operating system for moving money across crypto, bank, and mobile money rails. Phase One (wallets, swaps, and treasury on BNB Smart Chain) is live today; the multi-rail Smart Router is in active development. ${a('/aegis', 'Explore AEGIS')}.</li>
+      <li><strong>AEGIS</strong> — a financial operating system for moving money across crypto, bank, and mobile money rails. Phase One (wallets, swaps, and treasury) is live today on <strong>BNB Smart Chain</strong> and <strong>MST Blockchain</strong>, the two live settlement rails of the AEGIS Smart Router. Banking, mobile money, and Circle Arc/USDC rails are not yet live. ${a('/aegis', 'Explore AEGIS')}.</li>
       <li><strong>Cozanet AI</strong> — intelligent products and assistants powered by artificial intelligence.</li>
       <li><strong>Automation</strong> — a workflow engine for building, deploying, and managing automated workflows across systems.</li>
       <li><strong>Developer Platform</strong> — APIs, SDKs, and tools built on a gateway-first, microservices architecture. ${a('/developers', 'Developer platform overview')}.</li>
@@ -64,9 +64,16 @@ const CONTENT = {
       <li>In-app notifications and the Cozanet AI assistant with persistent memory.</li>
     </ul>
     ${status('LIVE — Phase One, at aegis.cozanet.net')}
+    <h2>Live settlement rails (the Smart Router)</h2>
+    <ul>
+      <li><strong>BNB Smart Chain</strong> — live; the primary settlement environment for supported digital-asset flows.</li>
+      <li><strong>MST Blockchain</strong> — <strong>live on mainnet</strong> (chain ID 4646). Dollar settlement on MST uses USDC.e, a bridged USDC issued by Onestable Limited — not native Circle USDC.</li>
+    </ul>
+    <p>Settlement routing runs on BNB Chain and MST Blockchain. Stellar is <em>not</em> in the Smart Router: Stellar wallet support is retained (deterministic derivation and in-memory signing through the Protected Wallet Service) but no settlement is routed through it.</p>
+    ${status('LIVE — BNB Smart Chain + MST Blockchain')}
     <h2>In development</h2>
     <ul>
-      <li>Multi-rail Smart Router: banking rails, mobile money, Stellar, and Circle Arc/USDC settlement.</li>
+      <li>Banking rails, mobile money rails, and Circle Arc/USDC settlement — architecture-defined, not yet live in production.</li>
       <li>Android application (built and in testing; Play Store release pending).</li>
     </ul>
     ${status('IN DEVELOPMENT')}
@@ -102,7 +109,7 @@ const CONTENT = {
     <h1>Products — Cozanet</h1>
     <p>Cozanet's products span AI, automation, developer tools, and financial infrastructure.</p>
     <ul>
-      <li><strong>${a('/aegis', 'AEGIS')}</strong> — the flagship: a financial operating system moving money across Africa's crypto, bank, and mobile money rails. Phase One is live; Smart Router in development.</li>
+      <li><strong>${a('/aegis', 'AEGIS')}</strong> — the flagship: a financial operating system moving money across Africa's crypto, bank, and mobile money rails. Phase One is live, with the Smart Router live on BNB Smart Chain and MST Blockchain; banking, mobile money, and Circle Arc/USDC rails are in development.</li>
       <li><strong>Cozanet AI</strong> — intelligent assistants and AI products, including the persistent-memory assistant inside AEGIS (live) and the broader AI platform (in development).</li>
       <li><strong>Automation</strong> — a workflow engine for automated, cross-system workflows (in development).</li>
       <li><strong>Developer Platform</strong> — gateway-first APIs, SDKs, and tools. ${a('/developers', 'Explore the developer platform')}.</li>
@@ -146,7 +153,7 @@ const CONTENT = {
       <li><strong>Wallets:</strong> custodial — keys are derived deterministically from a protected master seed and managed server-side. Users operate wallets through their AEGIS account. A non-custodial option is planned, not live.</li>
       <li><strong>On-chain operations:</strong> transactions are constructed and signed server-side and broadcast to BNB Smart Chain.</li>
       <li><strong>Audit trails:</strong> platform events are written to append-only audit logging.</li>
-      <li><strong>Known limitations:</strong> custodial key management concentrates risk on Cozanet infrastructure; smart-contract risk on third-party DEX routers applies to swaps; the multi-rail Smart Router is not yet live.</li>
+      <li><strong>Known limitations:</strong> custodial key management concentrates risk on Cozanet infrastructure; smart-contract risk on third-party DEX routers applies to swaps; the Smart Router is live on BNB Smart Chain and MST Blockchain, while banking, mobile money, and Circle Arc/USDC rails are not yet live.</li>
     </ul>
     <h2>Responsible disclosure</h2>
     <p>Report suspected vulnerabilities to ${a('mailto:security@cozanet.net', 'security@cozanet.net')}. Please allow reasonable time for a fix before public disclosure.</p>
@@ -186,9 +193,15 @@ const CONTENT = {
       <li>Notifications (in-app and email) and the Cozanet AI assistant with persistent memory.</li>
       <li>Live at ${a('https://aegis.cozanet.net', 'aegis.cozanet.net')}.</li>
     </ul>
+    <h2>Live settlement rails</h2>
+    <ul>
+      <li><strong>BNB Smart Chain</strong> — live settlement environment.</li>
+      <li><strong>MST Blockchain</strong> — live on mainnet (chain ID 4646); dollar settlement uses USDC.e (bridged USDC, Onestable Limited).</li>
+    </ul>
+    <p>Stellar is not part of the Smart Router. Stellar wallet derivation and in-memory signing are retained, but settlement routing runs on BNB Chain and MST Blockchain.</p>
     <h2>Under development</h2>
     <ul>
-      <li>Multi-rail Smart Router — banking, mobile money, Stellar, Circle Arc/USDC.</li>
+      <li>Banking rails, mobile money rails, and Circle Arc/USDC settlement — architecture-defined, not yet live.</li>
       <li>Android app — built, in testing, Play Store release pending.</li>
     </ul>
     <h2>Planned</h2>
@@ -204,13 +217,14 @@ const CONTENT = {
     <h1>Roadmap — Live, In Development, Planned</h1>
     <h2>🟢 Live today</h2>
     <ul>
-      <li>AEGIS Phase One: custodial wallets, swaps, treasury fee ledger, and the AI assistant on BNB Smart Chain (${a('https://aegis.cozanet.net', 'aegis.cozanet.net')}).</li>
+      <li>AEGIS Phase One: custodial wallets, swaps, treasury fee ledger, and the AI assistant (${a('https://aegis.cozanet.net', 'aegis.cozanet.net')}).</li>
+      <li>Smart Router live on two settlement rails: <strong>BNB Smart Chain</strong> and <strong>MST Blockchain</strong> (mainnet, chain ID 4646).</li>
       <li>Cozanet AI assistant with persistent conversation memory inside AEGIS.</li>
       <li>This website, documentation, and the public GitHub organization.</li>
     </ul>
     <h2>🟡 In development</h2>
     <ul>
-      <li>Multi-rail Smart Router: banking rails, mobile money, Stellar, Circle Arc/USDC settlement.</li>
+      <li>Banking rails, mobile money rails, and Circle Arc/USDC settlement — architecture-defined, not yet live.</li>
       <li>AEGIS Android app (built, in device testing; Play Store release pending).</li>
       <li>Developer SDK and public API documentation.</li>
     </ul>

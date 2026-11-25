@@ -48,10 +48,10 @@ export default function StellarSection() {
             <div className="flex items-center gap-3 px-5 py-4 rounded-card bg-coz-gold-light border border-coz-gold/30">
               <span className="w-2 h-2 rounded-full bg-coz-gold animate-pulse-dot shrink-0" />
               <p className="text-[0.9375rem] text-coz-black leading-relaxed">
-                <span className="font-medium">Live in production.</span>{' '}
-                Stellar is fully integrated into AEGIS: wallets are derived deterministically and every
-                transaction is signed in-memory by the Protected Wallet Service. The rail is enabled
-                in production today — the first live transfers are the next milestone.
+                <span className="font-medium">Wallet support only — not in the Smart Router.</span>{' '}
+                Stellar wallets are derived deterministically and transactions are signed in-memory by
+                the Protected Wallet Service. Settlement routing runs on BNB Chain and MST Blockchain;
+                no settlement is routed through Stellar.
               </p>
             </div>
           </div>
@@ -79,9 +79,9 @@ export default function StellarSection() {
               </div>
               {/* Building */}
               <div className="flex flex-col sm:flex-row sm:items-center gap-3 px-6 py-4 rounded-card bg-coz-gold-light/50 border border-coz-gold/30">
-                <span className="text-label text-coz-gold-dark uppercase shrink-0 sm:w-28">Building</span>
+                <span className="text-label text-coz-gold-dark uppercase shrink-0 sm:w-28">Wallets</span>
                 <p className="text-[1rem] text-coz-black">
-                  <span className="font-medium">Stellar</span> — Live in production: deterministic wallet derivation and in-memory signing via the Protected Wallet Service, verified end-to-end. First settled transfers are the next milestone.
+                  <span className="font-medium">Stellar</span> — Wallet support retained: deterministic derivation and in-memory signing via the Protected Wallet Service. Not part of the Smart Router; settlement routing runs on BNB Chain and MST Blockchain.
                 </p>
               </div>
               {/* Planned */}

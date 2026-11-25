@@ -42,15 +42,15 @@ export const settlementRails: SettlementRail[] = [
   {
     name: 'MST Blockchain',
     shortName: 'MST',
-    status: 'integration_in_progress',
-    statusLabel: 'Integrated',
+    status: 'live',
+    statusLabel: 'Live',
     description: 'MST rail live on mainnet. Dollar settlement on MST uses USDC.e, a bridged USDC issued by Onestable Limited — not native Circle USDC.',
   },
   {
     name: 'Stellar',
     shortName: 'Stellar',
-    status: 'live',
-    statusLabel: 'Live',
+    status: 'integration_in_progress',
+    statusLabel: 'Wallets only',
     description: 'Stellar wallet support is kept: deterministic derivation and in-memory signing through the Protected Wallet Service. Settlement routing currently runs on BNB Chain and MST Blockchain.',
   },
   {
@@ -58,7 +58,7 @@ export const settlementRails: SettlementRail[] = [
     shortName: 'Circle Arc',
     status: 'planned',
     statusLabel: 'Planned',
-    description: 'A regulated digital-dollar settlement and liquidity rail. Architecture-defined in AEGIS v3 as a hybrid-path and automatic-failover option alongside BNB Smart Chain and Stellar — not yet a live production flow.',
+    description: 'A regulated digital-dollar settlement and liquidity rail. Architecture-defined in AEGIS v3 as a hybrid-path and automatic-failover option alongside BNB Smart Chain and MST Blockchain — not yet a live production flow.',
   },
   {
     name: 'Additional Payment Rails',

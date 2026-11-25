@@ -15,7 +15,8 @@
  *   Smart Router
  *     |
  *     +-- BNB Provider           (live)
- *     +-- Stellar Provider       (live)
+ *     +-- MST Provider           (live, mainnet)
+ *     +-- Stellar Provider       (wallet support kept; not in the router)
  *     +-- Circle Arc / USDC Provider (planned)
  *     +-- Future Payment Provider (planned)
  */
@@ -36,14 +37,21 @@ export const settlementRails: SettlementRail[] = [
     shortName: 'BNB',
     status: 'live',
     statusLabel: 'Live',
-    description: 'Current production settlement environment. AEGIS routes supported digital-asset transfers and settlement through BNB Smart Chain.',
+    description: 'AEGIS runs on BNB Chain and MST Blockchain. BNB Smart Chain remains the primary settlement environment for supported digital-asset flows.',
+  },
+  {
+    name: 'MST Blockchain',
+    shortName: 'MST',
+    status: 'live',
+    statusLabel: 'Live (mainnet)',
+    description: 'MST rail live on mainnet. Dollar settlement on MST uses USDC.e, a bridged USDC issued by Onestable Limited — not native Circle USDC.',
   },
   {
     name: 'Stellar',
     shortName: 'Stellar',
     status: 'live',
     statusLabel: 'Live',
-    description: 'Stellar settlement and payment rail, live in production: deterministic wallet derivation and in-memory transaction signing through the Protected Wallet Service, with a stablecoin and payment infrastructure focus.',
+    description: 'Stellar wallet support is kept: deterministic derivation and in-memory signing through the Protected Wallet Service. Settlement routing currently runs on BNB Chain and MST Blockchain.',
   },
   {
     name: 'Circle Arc / USDC',

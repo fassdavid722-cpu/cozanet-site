@@ -56,10 +56,13 @@ export default function MstCoverageSection() {
           <h3 className="text-h4 text-white mb-2">Africa coverage list</h3>
           <p className="text-sm text-coz-slate-light mb-6 max-w-[70ch]">{AFRICA_COVERAGE_SUMMARY}</p>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-6 gap-y-2">
-            {africaCoverage.map((name) => (
-              <div key={name} className="flex items-start gap-2 py-1">
+            {africaCoverage.map((c) => (
+              <div key={c.iso2} className="flex items-start gap-2 py-1">
                 <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-coz-slate shrink-0" />
-                <span className="text-[0.95rem] text-coz-slate-light leading-snug">{name}</span>
+                <span className="text-[0.95rem] text-coz-slate-light leading-snug">
+                  {c.name}
+                  <span className="ml-1 text-xs text-coz-slate">{c.iso2} · {c.currencyCode}</span>
+                </span>
               </div>
             ))}
           </div>

@@ -1,9 +1,9 @@
 import SectionHeader from '../../components/SectionHeader';
 import ScrollReveal from '../../components/ScrollReveal';
 import {
+  AFRICA_COVERAGE_SUMMARY,
   africaCoverage,
   africaCoverageCounts,
-  DISPUTED_NOTE,
   MST_COVERAGE_NOTE,
 } from '../../data/africaCoverage';
 
@@ -44,8 +44,8 @@ export default function MstCoverageSection() {
                   <div className="text-sm text-coz-slate-light">AU member states</div>
                 </div>
                 <div>
-                  <div className="text-3xl font-semibold text-white">{africaCoverageCounts.total}</div>
-                  <div className="text-sm text-coz-slate-light">entries incl. disputed</div>
+                  <div className="text-3xl font-semibold text-white">+{africaCoverageCounts.plusOne}</div>
+                  <div className="text-sm text-coz-slate-light">Western Sahara</div>
                 </div>
               </div>
             </div>
@@ -54,25 +54,12 @@ export default function MstCoverageSection() {
 
         <div className="mt-16">
           <h3 className="text-h4 text-white mb-2">Africa coverage list</h3>
-          <p className="text-sm text-coz-slate-light mb-6 max-w-[70ch]">{DISPUTED_NOTE}</p>
+          <p className="text-sm text-coz-slate-light mb-6 max-w-[70ch]">{AFRICA_COVERAGE_SUMMARY}</p>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-6 gap-y-2">
-            {africaCoverage.map((c) => (
-              <div key={c.name} className="flex items-start gap-2 py-1">
-                <span
-                  className={
-                    c.status === 'disputed'
-                      ? 'mt-1.5 h-1.5 w-1.5 rounded-full bg-coz-gold shrink-0'
-                      : 'mt-1.5 h-1.5 w-1.5 rounded-full bg-coz-slate shrink-0'
-                  }
-                />
-                <span className="text-[0.95rem] text-coz-slate-light leading-snug">
-                  {c.name}
-                  {c.status === 'disputed' && (
-                    <span className="ml-2 text-[0.7rem] uppercase tracking-wide text-coz-gold border border-coz-gold/40 rounded px-1.5 py-0.5 align-middle">
-                      Disputed
-                    </span>
-                  )}
-                </span>
+            {africaCoverage.map((name) => (
+              <div key={name} className="flex items-start gap-2 py-1">
+                <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-coz-slate shrink-0" />
+                <span className="text-[0.95rem] text-coz-slate-light leading-snug">{name}</span>
               </div>
             ))}
           </div>

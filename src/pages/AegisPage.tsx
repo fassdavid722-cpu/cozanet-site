@@ -2,6 +2,7 @@ import AegisHeroSection from '../sections/aegis/AegisHeroSection';
 import AegisFeaturesSection from '../sections/aegis/AegisFeaturesSection';
 import HowAegisWorksSection from '../sections/aegis/HowAegisWorksSection';
 import MultiRailSection from '../sections/aegis/MultiRailSection';
+import MstCoverageSection from '../sections/aegis/MstCoverageSection';
 import StellarSection from '../sections/aegis/StellarSection';
 import CircleArcSection from '../sections/aegis/CircleArcSection';
 import AIAssistantSection from '../sections/aegis/AIAssistantSection';
@@ -18,6 +19,7 @@ export default function AegisPage() {
       <HowAegisWorksSection />
       <div className="section-bridge-light-dark" />
       <MultiRailSection />
+      <MstCoverageSection />
       <div className="section-bridge-dark-light" />
       <StellarSection />
       <CircleArcSection />

@@ -16,7 +16,7 @@ regulated financial service is delivered through appropriately licensed partners
 - Company positioning: Intelligent Infrastructure for the Digital Economy
 - Product: AEGIS (AEGIS by Cozanet)
 - Token: CZN (BEP-20, BNB Smart Chain)
-- Founder: Ifeanyi, known publicly as CozyCrypto
+- Founder: CozyCrypto
 - Official website: https://cozanet.net
 - GitHub: https://github.com/CozanetHQ
 - X: https://x.com/CozyCrypto_io

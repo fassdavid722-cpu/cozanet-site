@@ -14,7 +14,7 @@ const orgLd = {
   url: site.url,
   logo: site.logo,
   sameAs: site.sameAs,
-  founder: { '@type': 'Person', name: 'Ifeanyi', alternateName: 'CozyCrypto' },
+  founder: { '@type': 'Person', name: 'CozyCrypto' },
   description:
     "Cozanet is a software and technology company building intelligent software products, digital platforms and infrastructure for the evolving digital economy. Its current flagship product, AEGIS, is a financial technology product focused on smart routing between digital assets and financial infrastructure.",
   disambiguatingDescription:

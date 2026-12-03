@@ -50,7 +50,7 @@ const CONTENT = {
     <h2>What is live vs in development</h2>
     <p>Cozanet separates claims from reality. ${a('/roadmap', 'View the roadmap')} shows exactly what is live, in development, and planned, and the ${a('/changelog', 'development changelog')} records genuine milestones.</p>
     <h2>Company</h2>
-    <p>Founded by Ifeanyi, known publicly as CozyCrypto. ${a('/company', 'About the company')}, ${a('/technology', 'the technology architecture')}, ${a('/security', 'the security model')}, and ${a('/documentation', 'documentation')}.</p>`,
+    <p>Founded by CozyCrypto. ${a('/company', 'About the company')}, ${a('/technology', 'the technology architecture')}, ${a('/security', 'the security model')}, and ${a('/documentation', 'documentation')}.</p>`,
 
   '/aegis': `
     <span class="pill">Cozanet Financial Operating System</span>
@@ -163,7 +163,7 @@ const CONTENT = {
     <span class="pill">About Cozanet</span>
     <h1>About Cozanet</h1>
     <p>Cozanet is a software and technology company building intelligent infrastructure for the digital economy. Its current flagship product, ${a('/aegis', 'AEGIS')}, is a financial operating system focused on smart routing between digital assets and financial infrastructure.</p>
-    <p>Cozanet was founded by Ifeanyi, known publicly as CozyCrypto.</p>
+    <p>Cozanet was founded by CozyCrypto.</p>
     <h2>Contact</h2>
     <ul>
       <li>General: info@cozanet.net</li>
@@ -291,7 +291,7 @@ const orgLd = {
   url: site.url,
   logo: site.logo,
   sameAs: site.sameAs,
-  founder: { '@type': 'Person', name: 'Ifeanyi', alternateName: 'CozyCrypto' },
+  founder: { '@type': 'Person', name: 'CozyCrypto' },
   description: 'Cozanet is a software and technology company building intelligent software products, digital platforms and infrastructure for the evolving digital economy. Its current flagship product, AEGIS, is a financial technology product focused on smart routing between digital assets and financial infrastructure.',
   disambiguatingDescription: 'Cozanet is a software and technology company. It is not a bank, payment processor, cryptocurrency exchange or financial services provider; AEGIS is one of its financial technology products and any regulated financial service is delivered through appropriately licensed partners.',
   knowsAbout: [

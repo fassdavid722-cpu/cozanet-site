@@ -1,5 +1,5 @@
 import ScrollReveal from '../components/ScrollReveal';
-import { Shield, Brain, Workflow, Code2, Building2 } from 'lucide-react';
+import { Shield, Workflow, Code2, Building2 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 const products = [
@@ -11,15 +11,6 @@ const products = [
     features: ['Smart Routing', 'Identity', 'Wallet Infrastructure', 'Settlement', 'AI Automation'],
     href: '/aegis',
     accent: 'border-coz-purple',
-  },
-  {
-    icon: <Brain size={28} className="text-coz-link" />,
-    title: 'AI Platform',
-    subtitle: 'Intelligent Products',
-    description: 'Future intelligent products powered by artificial intelligence. Designed to augment human capability across financial analysis, automation, and decision-making.',
-    features: ['Natural Language Queries', 'Predictive Analytics', 'Smart Recommendations', 'Pattern Recognition'],
-    href: '/products',
-    accent: 'border-coz-link',
   },
   {
     icon: <Workflow size={28} className="text-green-600" />,

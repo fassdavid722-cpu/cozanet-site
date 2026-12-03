@@ -109,7 +109,6 @@ story.append(Paragraph(
 ))
 story.append(bullets([
     "<b>AEGIS</b> — Financial Operating System: wallets, payments, portfolio, and smart routing. The flagship product.",
-    "<b>AI Platform</b> — Intelligent products that augment financial analysis, automation, and decision-making.",
     "<b>Automation</b> — Workflow engine for building and deploying automated financial and business logic.",
     "<b>Developer Platform</b> — APIs, SDKs, and documentation for building on Cozanet infrastructure.",
     "<b>Enterprise</b> — Compliance-ready, white-label infrastructure for organizations at global scale.",

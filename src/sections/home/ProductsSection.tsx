@@ -1,4 +1,4 @@
-import { Shield, Brain, Workflow, Code2, Building2 } from 'lucide-react';
+import { Shield, Workflow, Code2, Building2 } from 'lucide-react';
 import SectionHeader from '../../components/SectionHeader';
 import ScrollReveal from '../../components/ScrollReveal';
 
@@ -10,13 +10,6 @@ const products = [
     description: 'A financial operating system moving money across Africa’s crypto, bank, and mobile money rails — a smart-routing and settlement layer for digital assets, payments and financial applications.',
     link: { label: 'Explore AEGIS', href: '/aegis' },
     topBorder: '#6C2BD9',
-  },
-  {
-    icon: <Brain size={24} className="text-coz-gold" />,
-    title: 'AI Platform',
-    subtitle: 'Intelligent Products',
-    description: 'Future intelligent products powered by artificial intelligence, designed to augment human capability.',
-    link: { label: 'Learn More', href: '/products' },
   },
   {
     icon: <Workflow size={24} className="text-coz-gold" />,

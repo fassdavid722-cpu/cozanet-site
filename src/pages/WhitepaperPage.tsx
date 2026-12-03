@@ -174,7 +174,6 @@ export default function WhitepaperPage() {
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mt-16">
             {[
               { title: 'AEGIS', desc: 'Programmable financial infrastructure — identity, wallet infrastructure, smart routing, settlement, and payment infrastructure. By Cozanet.' },
-              { title: 'AI Platform', desc: 'Intelligent products that augment financial analysis, automation, and decision-making.' },
               { title: 'Automation', desc: 'Workflow engine for building and deploying automated financial and business logic.' },
               { title: 'Developer Platform', desc: 'APIs, SDKs, and documentation for building on Cozanet infrastructure.' },
               { title: 'Enterprise', desc: 'Compliance-ready, white-label infrastructure for organizations at global scale.' },

@@ -29,7 +29,6 @@ const orgLd = {
     'Payment routing',
     'Digital settlement',
     'Developer infrastructure',
-    'Artificial intelligence',
   ],
   areaServed: [
     { '@type': 'Place', name: 'Africa' },

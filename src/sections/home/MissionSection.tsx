@@ -4,7 +4,6 @@ import { Link } from 'react-router-dom';
 
 const ecosystemProducts = [
   { name: 'AEGIS', href: '/aegis', accent: true },
-  { name: 'AI Platform', href: '/products', accent: false },
   { name: 'Automation', href: '/products', accent: false },
   { name: 'Developer Platform', href: '/developers', accent: false },
   { name: 'Enterprise Platform', href: '/products', accent: false },

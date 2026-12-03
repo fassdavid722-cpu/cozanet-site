@@ -38,11 +38,10 @@ const CONTENT = {
   '/': `
     <span class="pill">Software, AI &amp; Financial Infrastructure</span>
     <h1>Cozanet — Intelligent infrastructure for the digital economy</h1>
-    <p>Cozanet builds the products, platforms, and protocols that power intelligent software, financial infrastructure, and automation across the global digital economy. Our products span AI, automation, and developer tools — starting with ${a('/aegis', 'AEGIS')}, our financial operating system moving money across Africa's crypto, bank, and mobile money rails.</p>
+    <p>Cozanet builds the products, platforms, and protocols that power intelligent software, financial infrastructure, and automation across the global digital economy. Our products span financial infrastructure, automation, and developer tools — starting with ${a('/aegis', 'AEGIS')}, our financial operating system moving money across Africa's crypto, bank, and mobile money rails.</p>
     <h2>Products</h2>
     <ul>
       <li><strong>AEGIS</strong> — a financial operating system for moving money across crypto, bank, and mobile money rails. Phase One (wallets, swaps, and treasury) is live today on <strong>BNB Smart Chain</strong> and <strong>MST Blockchain</strong>, the two live settlement rails of the AEGIS Smart Router. Banking, mobile money, and Circle Arc/USDC rails are not yet live. ${a('/aegis', 'Explore AEGIS')}.</li>
-      <li><strong>Cozanet AI</strong> — intelligent products and assistants powered by artificial intelligence.</li>
       <li><strong>Automation</strong> — a workflow engine for building, deploying, and managing automated workflows across systems.</li>
       <li><strong>Developer Platform</strong> — APIs, SDKs, and tools built on a gateway-first, microservices architecture. ${a('/developers', 'Developer platform overview')}.</li>
       <li><strong>CZN</strong> — the ecosystem token of the Cozanet platform, on BNB Smart Chain. ${a('/czn', 'Read the CZN token page')}.</li>
@@ -107,10 +106,9 @@ const CONTENT = {
   '/products': `
     <span class="pill">Cozanet Products</span>
     <h1>Products — Cozanet</h1>
-    <p>Cozanet's products span AI, automation, developer tools, and financial infrastructure.</p>
+    <p>Cozanet's products span financial infrastructure, automation, and developer tools.</p>
     <ul>
       <li><strong>${a('/aegis', 'AEGIS')}</strong> — the flagship: a financial operating system moving money across Africa's crypto, bank, and mobile money rails. Phase One is live, with the Smart Router live on BNB Smart Chain and MST Blockchain; banking, mobile money, and Circle Arc/USDC rails are in development.</li>
-      <li><strong>Cozanet AI</strong> — intelligent assistants and AI products, including the persistent-memory assistant inside AEGIS (live) and the broader AI platform (in development).</li>
       <li><strong>Automation</strong> — a workflow engine for automated, cross-system workflows (in development).</li>
       <li><strong>Developer Platform</strong> — gateway-first APIs, SDKs, and tools. ${a('/developers', 'Explore the developer platform')}.</li>
       <li><strong>${a('/czn', 'CZN')}</strong> — the Cozanet ecosystem token on BNB Smart Chain.</li>
@@ -304,7 +302,6 @@ const orgLd = {
     'Payment routing',
     'Digital settlement',
     'Developer infrastructure',
-    'Artificial intelligence',
   ],
   areaServed: [
     { '@type': 'Place', name: 'Africa' },

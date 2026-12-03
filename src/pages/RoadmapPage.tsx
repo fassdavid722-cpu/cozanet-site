@@ -6,7 +6,7 @@ const tiers = [
     label: 'Live today',
     color: 'bg-emerald-100 text-emerald-800',
     items: [
-      { title: 'AEGIS Phase One', desc: 'Custodial wallets, token swaps, and the treasury fee ledger on BNB Smart Chain — deployed and usable at aegis.cozanet.net.' },
+      { title: 'AEGIS Phase One', desc: 'Custodial wallets, token swaps, and the treasury fee ledger on BNB Smart Chain.' },
       { title: 'Cozanet AI assistant', desc: 'In-app assistant with persistent conversation memory and extracted user facts, live in production.' },
       { title: 'Stellar wallet support', desc: 'Deterministic Stellar wallet derivation and in-memory transaction signing through the Protected Wallet Service, verified end-to-end. Wallet support only — Stellar is not part of the Smart Router.' },
       { title: 'Notifications', desc: 'In-app notifications and transactional email via the notification engine.' },

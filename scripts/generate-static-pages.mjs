@@ -162,7 +162,7 @@ const CONTENT = {
   '/company': `
     <span class="pill">About Cozanet</span>
     <h1>About Cozanet</h1>
-    <p>Cozanet is a software infrastructure company building intelligent infrastructure for the digital economy. Its current flagship product, ${a('/aegis', 'AEGIS')}, is a financial operating system focused on smart routing between digital assets and financial infrastructure.</p>
+    <p>Cozanet is a software and technology company building intelligent infrastructure for the digital economy. Its current flagship product, ${a('/aegis', 'AEGIS')}, is a financial operating system focused on smart routing between digital assets and financial infrastructure.</p>
     <p>Cozanet was founded by Ifeanyi, known publicly as CozyCrypto.</p>
     <h2>Contact</h2>
     <ul>
@@ -184,7 +184,7 @@ const CONTENT = {
     <span class="pill">Cozanet Documentation</span>
     <h1>Documentation — Cozanet</h1>
     <h2>What Cozanet is</h2>
-    <p>Cozanet is a software infrastructure company. Its flagship product, ${a('/aegis', 'AEGIS')}, is a financial operating system moving money across Africa's crypto, bank, and mobile money rails.</p>
+    <p>Cozanet is a software and technology company. Its flagship product, ${a('/aegis', 'AEGIS')}, is a financial operating system moving money across Africa's crypto, bank, and mobile money rails.</p>
     <h2>What AEGIS currently does (LIVE)</h2>
     <ul>
       <li>Custodial wallets on BNB Smart Chain, provisioned at sign-up.</li>
@@ -290,7 +290,7 @@ const orgLd = {
   logo: site.logo,
   sameAs: site.sameAs,
   founder: { '@type': 'Person', name: 'Ifeanyi', alternateName: 'CozyCrypto' },
-  description: 'Cozanet is a software infrastructure company building intelligent infrastructure for the digital economy. Its current flagship product, AEGIS, is a financial operating system focused on smart routing between digital assets and financial infrastructure.',
+  description: 'Cozanet is a software and technology company building intelligent infrastructure for the digital economy. Its current flagship product, AEGIS, is a financial operating system focused on smart routing between digital assets and financial infrastructure.',
 };
 const siteLd = {
   '@context': 'https://schema.org',

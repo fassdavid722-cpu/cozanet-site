@@ -8,13 +8,33 @@ const site = seoRoutes.site as { name: string; url: string; logo: string; sameAs
 const orgLd = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
+  '@id': site.url + '/#organization',
   name: 'Cozanet',
+  alternateName: 'Cozanet Technologies',
   url: site.url,
   logo: site.logo,
   sameAs: site.sameAs,
   founder: { '@type': 'Person', name: 'Ifeanyi', alternateName: 'CozyCrypto' },
   description:
-    "Cozanet is a software infrastructure company building intelligent infrastructure for the digital economy. Its current flagship product, AEGIS, is a financial operating system focused on smart routing between digital assets and financial infrastructure.",
+    "Cozanet is a software and technology company building intelligent software products, digital platforms and infrastructure for the evolving digital economy. Its current flagship product, AEGIS, is a financial technology product focused on smart routing between digital assets and financial infrastructure.",
+  disambiguatingDescription:
+    "Cozanet is a software and technology company. It is not a bank, payment processor, cryptocurrency exchange or financial services provider; AEGIS is one of its financial technology products and any regulated financial service is delivered through appropriately licensed partners.",
+  knowsAbout: [
+    'Software engineering',
+    'Digital infrastructure',
+    'Technology product development',
+    'Digital platforms',
+    'Blockchain technology',
+    'Financial technology',
+    'Payment routing',
+    'Digital settlement',
+    'Developer infrastructure',
+    'Artificial intelligence',
+  ],
+  areaServed: [
+    { '@type': 'Place', name: 'Africa' },
+    { '@type': 'Place', name: 'Worldwide' },
+  ],
 };
 
 /**
@@ -32,7 +52,7 @@ export default function Seo() {
     const title = route?.title ?? 'Cozanet';
     const description =
       route?.description ??
-      "Cozanet builds software infrastructure for connecting digital assets, blockchain networks and financial systems, with AEGIS as its smart-routing financial operating system.";
+      "Cozanet builds software products and infrastructure connecting digital assets, blockchain networks and financial systems, with AEGIS as its smart-routing financial operating system.";
     const canonical = site.url + (norm === '/' ? '/' : norm);
 
     document.title = title;

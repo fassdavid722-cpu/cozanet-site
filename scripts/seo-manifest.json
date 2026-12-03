@@ -12,7 +12,7 @@
   "routes": {
     "/": {
       "title": "Cozanet — Intelligent Infrastructure for the Digital Economy",
-      "description": "Cozanet builds software infrastructure for connecting digital assets, blockchain networks and financial systems, with AEGIS as its smart-routing financial operating system.",
+      "description": "Cozanet builds software products and infrastructure connecting digital assets, blockchain networks and financial systems, with AEGIS as its smart-routing financial operating system.",
       "priority": 1.0
     },
     "/aegis": {
@@ -47,7 +47,7 @@
     },
     "/company": {
       "title": "About Cozanet — Company, Mission, and Contact",
-      "description": "Cozanet is a software infrastructure company. Learn about the mission, the team, and how to contact Cozanet.",
+      "description": "Cozanet is a software and technology company. Learn about the mission, the team, and how to contact Cozanet.",
       "priority": 0.7
     },
     "/documentation": {

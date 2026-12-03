@@ -285,19 +285,38 @@ const CONTENT = {
 const orgLd = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
+  '@id': site.url + '/#organization',
   name: 'Cozanet',
+  alternateName: 'Cozanet Technologies',
   url: site.url,
   logo: site.logo,
   sameAs: site.sameAs,
   founder: { '@type': 'Person', name: 'Ifeanyi', alternateName: 'CozyCrypto' },
-  description: 'Cozanet is a software and technology company building intelligent infrastructure for the digital economy. Its current flagship product, AEGIS, is a financial operating system focused on smart routing between digital assets and financial infrastructure.',
+  description: 'Cozanet is a software and technology company building intelligent software products, digital platforms and infrastructure for the evolving digital economy. Its current flagship product, AEGIS, is a financial technology product focused on smart routing between digital assets and financial infrastructure.',
+  disambiguatingDescription: 'Cozanet is a software and technology company. It is not a bank, payment processor, cryptocurrency exchange or financial services provider; AEGIS is one of its financial technology products and any regulated financial service is delivered through appropriately licensed partners.',
+  knowsAbout: [
+    'Software engineering',
+    'Digital infrastructure',
+    'Technology product development',
+    'Digital platforms',
+    'Blockchain technology',
+    'Financial technology',
+    'Payment routing',
+    'Digital settlement',
+    'Developer infrastructure',
+    'Artificial intelligence',
+  ],
+  areaServed: [
+    { '@type': 'Place', name: 'Africa' },
+    { '@type': 'Place', name: 'Worldwide' },
+  ],
 };
 const siteLd = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
   name: 'Cozanet',
   url: site.url,
-  publisher: { '@type': 'Organization', name: 'Cozanet', url: site.url },
+  publisher: { '@id': site.url + '/#organization' },
 };
 function breadcrumbLd(path, title) {
   return {
@@ -316,9 +335,12 @@ const aegisLd = {
   alternateName: 'AEGIS by Cozanet',
   applicationCategory: 'FinanceApplication',
   operatingSystem: 'Web, Android',
-  url: 'https://aegis.cozanet.net',
-  description: 'Cozanet\'s financial operating system for connecting Web3 assets with traditional financial and payment infrastructure.',
+  '@id': site.url + '/aegis#software',
+  url: site.url + '/aegis',
+  description: 'Cozanet\'s financial technology product for connecting digital assets with traditional financial and payment infrastructure.',
+  isPartOf: { '@id': site.url + '/#organization' },
   author: { '@type': 'Organization', name: 'Cozanet', url: site.url },
+  publisher: { '@id': site.url + '/#organization' },
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD', description: 'Account creation is free; network and platform fees apply to transactions.' },
 };
 

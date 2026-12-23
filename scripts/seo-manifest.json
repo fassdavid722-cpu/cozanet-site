@@ -1,15 +1,15 @@
 {
   "site": {
     "name": "Cozanet",
-    "url": "https://cozanet.net",
-    "logo": "https://cozanet.net/brand-assets/favicon-512.png",
+    "url": "https://cozanet-site.vercel.app",
+    "logo": "https://cozanet-site.vercel.app/brand-assets/favicon-512.png",
     "sameAs": [
       "https://x.com/CozyCrypto_io",
       "https://t.me/CozanetOfficial",
       "https://github.com/CozanetHQ",
       "https://www.linkedin.com/in/cozy-crypto-aaaa87438"
     ],
-    "ogImage": "https://cozanet.net/brand-assets/og-cover.png",
+    "ogImage": "https://cozanet-site.vercel.app/brand-assets/og-cover.png",
     "twitter": "@cozycrypto_io",
     "email": "info@cozanet.net",
     "address": {
@@ -23,7 +23,7 @@
       "name": "Ifeanyi Chukwugirim",
       "alternateName": "Cozy Crypto",
       "jobTitle": "Founder",
-      "url": "https://cozanet.net",
+      "url": "https://cozanet-site.vercel.app",
       "sameAs": [
         "https://x.com/CozyCrypto_io",
         "https://www.linkedin.com/in/cozy-crypto-aaaa87438",
@@ -32,7 +32,8 @@
     },
     "sameAsPending": [
       "F6S company page URL \u2014 not yet supplied; add to sameAs once confirmed"
-    ]
+    ],
+    "_temporaryCanonicalHost": "vercel.app mirror used while cozanet.net DNS is misconfigured; revert site.url to https://cozanet.net once A/CNAME are fixed"
   },
   "routes": {
     "/": {

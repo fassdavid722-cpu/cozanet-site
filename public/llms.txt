@@ -17,7 +17,7 @@ regulated financial service is delivered through appropriately licensed partners
 - Product: AEGIS (AEGIS by Cozanet)
 - Token: CZN (BEP-20, BNB Smart Chain)
 - Founder: CozyCrypto
-- Official website: https://cozanet.net
+- Official website: https://cozanet-site.vercel.app
 - GitHub: https://github.com/CozanetHQ
 - X: https://x.com/CozyCrypto_io
 - Telegram: https://t.me/CozanetOfficial
@@ -36,7 +36,7 @@ regulated financial service is delivered through appropriately licensed partners
 - AEGIS Phase One: custodial wallets on BNB Smart Chain, token swaps (PancakeSwap
   routing plus a dedicated CZN/WBNB pool), treasury fee ledger, in-app and email
   notifications, and the Cozanet AI assistant with persistent memory.
-- This website (https://cozanet.net) with documentation and security pages.
+- This website (https://cozanet-site.vercel.app) with documentation and security pages.
 
 The AEGIS web application is a confidential product interface behind its own
 authentication and security layer. It is not a public source of company
@@ -61,14 +61,14 @@ belong here, not there.
 - Verified contract page: https://bscscan.com/token/0xE470E53147E199E6a6C02a50473fF8E84bD2d2CA
 
 ## Key pages
-- AEGIS: https://cozanet.net/aegis
-- CZN token: https://cozanet.net/czn
-- Documentation: https://cozanet.net/documentation
-- Full documentation for AI systems: https://cozanet.net/llms-full.txt
-- Security: https://cozanet.net/security
-- Roadmap: https://cozanet.net/roadmap
-- Changelog: https://cozanet.net/changelog
-- Blog: https://cozanet.net/blog
+- AEGIS: https://cozanet-site.vercel.app/aegis
+- CZN token: https://cozanet-site.vercel.app/czn
+- Documentation: https://cozanet-site.vercel.app/documentation
+- Full documentation for AI systems: https://cozanet-site.vercel.app/llms-full.txt
+- Security: https://cozanet-site.vercel.app/security
+- Roadmap: https://cozanet-site.vercel.app/roadmap
+- Changelog: https://cozanet-site.vercel.app/changelog
+- Blog: https://cozanet-site.vercel.app/blog
 
 ## Claims this file will not make
 Not publicly disclosed: funding, partnerships, user counts, revenue. Cozanet does

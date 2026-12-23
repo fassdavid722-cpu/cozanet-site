@@ -1,5 +1,5 @@
-# Cozanet — https://cozanet.net
+# Cozanet — https://cozanet-site.vercel.app
 User-agent: *
 Allow: /
 
-Sitemap: https://cozanet.net/sitemap.xml
+Sitemap: https://cozanet-site.vercel.app/sitemap.xml

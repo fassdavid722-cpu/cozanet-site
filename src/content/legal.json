@@ -1,0 +1,90 @@
+{
+  "privacy": {
+    "label": "Privacy Policy",
+    "title": "Privacy Policy",
+    "updated": "July 2026",
+    "intro": "This policy explains what information Cozanet collects, how we use it, and the choices you have.",
+    "sections": [
+      {
+        "heading": "1. Information We Collect",
+        "body": "Account information you provide directly (name, email address) when you sign up, verify your email, or contact us. Usage information collected automatically, such as pages visited and general device/browser information, used to keep the site and product working reliably. We do not collect wallet private keys or seed phrases from you — those are generated and held server-side inside our Wallet Vault engine and are never transmitted to or requested from you directly."
+      },
+      {
+        "heading": "2. How We Use Information",
+        "body": "To operate your account and the services you request (for example identity verification, wallet provisioning, and transfers). To send essential account and security emails, such as verification codes. To respond to support and contact requests submitted through this site. To monitor, secure, and improve the reliability of our systems."
+      },
+      {
+        "heading": "3. How We Share Information",
+        "body": "We do not sell personal information. We share information only with service providers that help us operate (for example, our email delivery, cloud hosting, and authentication providers), under agreements that limit their use of it to providing that service, or when required by law."
+      },
+      {
+        "heading": "4. Data Retention and Security",
+        "body": "We retain account information for as long as your account is active, plus a limited period afterward for security, fraud-prevention, and legal purposes. Data is encrypted in transit (TLS) and access to production systems is restricted and logged. See our Documentation page for more detail on our technical security approach."
+      },
+      {
+        "heading": "5. Your Choices",
+        "body": "You can request a copy of the personal information we hold about you, ask us to correct it, or ask us to delete your account and associated data, subject to legal and operational retention requirements, by emailing info@cozanet.net."
+      },
+      {
+        "heading": "6. Changes to This Policy",
+        "body": "We will update the date at the top of this page whenever this policy changes, and post the updated version here."
+      }
+    ]
+  },
+  "terms": {
+    "label": "Terms of Service",
+    "title": "Terms of Service",
+    "updated": "July 2026",
+    "intro": "These terms govern your use of Cozanet's website and products, including AEGIS and the CZN token.",
+    "sections": [
+      {
+        "heading": "1. Using Our Services",
+        "body": "You must be able to form a legally binding contract to use our services, and you are responsible for keeping your account credentials secure. You agree not to use our services for anything illegal or fraudulent, or to attempt to circumvent our security controls."
+      },
+      {
+        "heading": "2. CZN Token",
+        "body": "CZN is a utility token as described in the Cozanet Whitepaper. It is not a security, equity, or investment contract, and holding CZN does not entitle you to profits, dividends, or ownership in Cozanet. Nothing on this site is investment, financial, legal, or tax advice."
+      },
+      {
+        "heading": "3. Products in Development",
+        "body": "Some features and engines described on this site are actively being built and are labelled In Development rather than live — see our Documentation page for the current, honest status of each component. We may change, delay, or discontinue features as the product evolves."
+      },
+      {
+        "heading": "4. No Warranty",
+        "body": "Our services are provided as is, without warranties of any kind, express or implied. We work hard to keep things reliable and secure, but we cannot guarantee the services will be uninterrupted, error-free, or completely secure."
+      },
+      {
+        "heading": "5. Limitation of Liability",
+        "body": "To the maximum extent permitted by law, Cozanet is not liable for indirect, incidental, or consequential damages arising from your use of our services, including losses related to digital assets or token value fluctuations."
+      },
+      {
+        "heading": "6. Changes to These Terms",
+        "body": "We will update the date at the top of this page whenever these terms change, and post the updated version here. Continued use of our services after a change means you accept the updated terms."
+      }
+    ]
+  },
+  "cookies": {
+    "label": "Cookie Policy",
+    "title": "Cookie Policy",
+    "updated": "July 2026",
+    "intro": "This page explains how Cozanet uses cookies and similar technologies on this website.",
+    "sections": [
+      {
+        "heading": "1. What Cookies We Use",
+        "body": "Essential cookies and local storage that keep the site and sign-in flow working correctly. We do not currently use third-party advertising or cross-site tracking cookies on this marketing website."
+      },
+      {
+        "heading": "2. Product and App Sessions",
+        "body": "When you sign in to a Cozanet product (such as AEGIS), a secure session token is used to keep you authenticated. This is a functional necessity, not a tracking mechanism, and is scoped to that product."
+      },
+      {
+        "heading": "3. Managing Cookies",
+        "body": "Most browsers let you block or delete cookies through their settings. Blocking essential cookies may prevent parts of the site, such as sign-in, from working correctly."
+      },
+      {
+        "heading": "4. Changes to This Policy",
+        "body": "If our use of cookies changes materially — for example if we add analytics or advertising cookies in the future — we will update this page and the date above."
+      }
+    ]
+  }
+}

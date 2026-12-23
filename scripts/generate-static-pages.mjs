@@ -368,7 +368,7 @@ const assetTags = [
 const faviconTags = (builtIndex.match(/<link rel="(icon|apple-touch-icon)"[^>]*>/g) || []).join('\n    ');
 
 const prerenderCss = `<style>
-      #__prerender { background:#08090b; color:#e7e7ea; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; }
+      #__prerender { background:#08090b; color:#e7e7ea; font-family:'Geist',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; }
       #__prerender a { color:#d9b872; text-decoration:none; }
       #__prerender h1 { font-size:2rem; margin:0 0 .5rem; }
       #__prerender h2 { font-size:1.4rem; margin:2rem 0 .5rem; color:#d9b872; }

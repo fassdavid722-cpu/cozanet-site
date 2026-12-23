@@ -6,112 +6,137 @@
     "sameAs": [
       "https://x.com/CozyCrypto_io",
       "https://t.me/CozanetOfficial",
-      "https://github.com/CozanetHQ"
+      "https://github.com/CozanetHQ",
+      "https://www.linkedin.com/in/cozy-crypto-aaaa87438"
+    ],
+    "ogImage": "https://cozanet.net/brand-assets/og-cover.png",
+    "twitter": "@cozycrypto_io",
+    "email": "info@cozanet.net",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Port Harcourt",
+      "addressRegion": "Rivers State",
+      "addressCountry": "NG"
+    },
+    "founder": {
+      "@type": "Person",
+      "name": "Ifeanyi Chukwugirim",
+      "alternateName": "Cozy Crypto",
+      "jobTitle": "Founder",
+      "url": "https://cozanet.net",
+      "sameAs": [
+        "https://x.com/CozyCrypto_io",
+        "https://www.linkedin.com/in/cozy-crypto-aaaa87438",
+        "https://github.com/CozanetHQ"
+      ]
+    },
+    "sameAsPending": [
+      "F6S company page URL \u2014 not yet supplied; add to sameAs once confirmed"
     ]
   },
   "routes": {
     "/": {
-      "title": "Cozanet — Intelligent Infrastructure for the Digital Economy",
+      "title": "Cozanet \u2014 Intelligent Infrastructure for the Digital Economy",
       "description": "Cozanet builds software products and infrastructure connecting digital assets, blockchain networks and financial systems, with AEGIS as its smart-routing financial operating system.",
       "priority": 1.0
     },
     "/aegis": {
-      "title": "AEGIS by Cozanet — Smart Routing Financial Infrastructure",
+      "title": "AEGIS by Cozanet \u2014 Smart Routing Financial Infrastructure",
       "description": "AEGIS is Cozanet's financial operating system for connecting Web3 assets with traditional financial and payment infrastructure.",
       "priority": 0.9
     },
     "/czn": {
-      "title": "CZN — Cozanet Token",
+      "title": "CZN \u2014 Cozanet Token",
       "description": "CZN is the native token associated with the Cozanet ecosystem, on BNB Smart Chain.",
       "priority": 0.9
     },
     "/products": {
-      "title": "Products — Cozanet | AEGIS, AI, Automation, Developer Tools",
+      "title": "Products \u2014 Cozanet | AEGIS, AI, Automation, Developer Tools",
       "description": "Cozanet's products: AEGIS financial operating system, Cozanet AI, workflow automation, and the developer platform.",
       "priority": 0.8
     },
     "/technology": {
-      "title": "Technology — Cozanet | Gateway-First Microservices Architecture",
-      "description": "How Cozanet software is built: a unified gateway routing to isolated domain engines — authentication, rate limiting, and independent scaling per service.",
+      "title": "Technology \u2014 Cozanet | Gateway-First Microservices Architecture",
+      "description": "How Cozanet software is built: a unified gateway routing to isolated domain engines \u2014 authentication, rate limiting, and independent scaling per service.",
       "priority": 0.7
     },
     "/developers": {
-      "title": "Developers — Cozanet | APIs, SDKs, and Integration",
+      "title": "Developers \u2014 Cozanet | APIs, SDKs, and Integration",
       "description": "Cozanet's gateway-first developer platform: APIs, SDKs, supported networks, and integration model for building on AEGIS infrastructure.",
       "priority": 0.7
     },
     "/security": {
-      "title": "Security — Cozanet | Security Model and Architecture",
+      "title": "Security \u2014 Cozanet | Security Model and Architecture",
       "description": "Cozanet's actual security model: authentication, wallet key management, transaction signing, permissions, known limitations, and responsible disclosure.",
       "priority": 0.7
     },
     "/company": {
-      "title": "About Cozanet — Company, Mission, and Contact",
+      "title": "About Cozanet \u2014 Company, Mission, and Contact",
       "description": "Cozanet is a software and technology company. Learn about the mission, the team, and how to contact Cozanet.",
       "priority": 0.7
     },
     "/documentation": {
-      "title": "Documentation — Cozanet | AEGIS and Platform Docs",
+      "title": "Documentation \u2014 Cozanet | AEGIS and Platform Docs",
       "description": "Cozanet documentation: what AEGIS is, what is live today, what is in development, supported networks, wallet and smart-routing architecture.",
       "priority": 0.8
     },
     "/roadmap": {
-      "title": "Roadmap — Cozanet | Live, In Development, Planned",
+      "title": "Roadmap \u2014 Cozanet | Live, In Development, Planned",
       "description": "The Cozanet roadmap, separated into what is live today, what is in active development, and what is planned.",
       "priority": 0.8
     },
     "/changelog": {
-      "title": "Changelog — Cozanet | Development Milestones",
+      "title": "Changelog \u2014 Cozanet | Development Milestones",
       "description": "A timestamped record of genuine Cozanet and AEGIS development milestones.",
       "priority": 0.7
     },
     "/whitepaper": {
-      "title": "Whitepaper — Cozanet",
+      "title": "Whitepaper \u2014 Cozanet",
       "description": "The Cozanet whitepaper: architecture, products, and the AEGIS smart-routing vision.",
       "priority": 0.6
     },
     "/privacy": {
-      "title": "Privacy Policy — Cozanet",
+      "title": "Privacy Policy \u2014 Cozanet",
       "description": "How Cozanet handles personal data on cozanet.net and aegis.cozanet.net.",
       "priority": 0.3
     },
     "/terms": {
-      "title": "Terms of Service — Cozanet",
+      "title": "Terms of Service \u2014 Cozanet",
       "description": "Terms of service for Cozanet websites and services.",
       "priority": 0.3
     },
     "/cookies": {
-      "title": "Cookie Policy — Cozanet",
+      "title": "Cookie Policy \u2014 Cozanet",
       "description": "Cookie usage on Cozanet websites.",
       "priority": 0.3
     },
     "/blog": {
-      "title": "Blog — Cozanet | Technical Articles on Financial Infrastructure",
+      "title": "Blog \u2014 Cozanet | Technical Articles on Financial Infrastructure",
       "description": "Technical articles from Cozanet: smart routing, cross-border settlement, Web3-to-financial infrastructure, and building AEGIS.",
       "priority": 0.8
     },
     "/blog/what-is-cozanet": {
-      "title": "What Is Cozanet? — Cozanet Blog",
+      "title": "What Is Cozanet? \u2014 Cozanet Blog",
       "description": "A factual introduction to Cozanet: what the company builds, what is live today, what is in development, and what is only planned.",
       "priority": 0.6
     },
     "/blog/aegis-smart-routing": {
-      "title": "What Is AEGIS and How Does Smart Routing Work? — Cozanet Blog",
+      "title": "What Is AEGIS and How Does Smart Routing Work? \u2014 Cozanet Blog",
       "description": "AEGIS is Cozanet's financial operating system. This article explains what is live today and how smart routing between crypto, bank, and mobile money rails is",
       "priority": 0.6
     },
     "/blog/cross-border-settlement-africa": {
-      "title": "Why Cross-Border Settlement Is Difficult in African Markets — Cozanet Blog",
+      "title": "Why Cross-Border Settlement Is Difficult in African Markets \u2014 Cozanet Blog",
       "description": "Fragmented rails, expensive remittances, currency volatility, and infrastructure gaps: the real reasons cross-border settlement across African markets is har",
       "priority": 0.6
     },
     "/blog/cozanet-web3-financial-infrastructure": {
-      "title": "Cozanet's Approach to Web3-to-Financial Infrastructure — Cozanet Blog",
+      "title": "Cozanet's Approach to Web3-to-Financial Infrastructure \u2014 Cozanet Blog",
       "description": "How Cozanet connects Web3 assets to traditional financial rails: custodial wallets today, a multi-rail Smart Router in development, and an architecture built",
       "priority": 0.6
     },
     "/blog/building-aegis-architecture-wallets-roadmap": {
-      "title": "Building AEGIS: Architecture, Wallets and Roadmap — Cozanet Blog",
+      "title": "Building AEGIS: Architecture, Wallets and Roadmap \u2014 Cozanet Blog",
       "description": "An engineering view of AEGIS: gateway-first microservices, custodial wallet derivation, audit logging, and a roadmap separated into live, in-development, and",
       "priority": 0.6
     }

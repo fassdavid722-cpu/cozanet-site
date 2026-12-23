@@ -280,6 +280,18 @@ const CONTENT = {
 };
 
 // ---------- JSON-LD ----------
+const personLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  '@id': site.url + '/#founder',
+  name: (site.founder && site.founder.name) || 'Ifeanyi Chukwugirim',
+  alternateName: (site.founder && site.founder.alternateName) || 'Cozy Crypto',
+  jobTitle: (site.founder && site.founder.jobTitle) || 'Founder',
+  url: site.url,
+  sameAs: (site.founder && site.founder.sameAs) || [site.sameAs[0]],
+  worksFor: { '@type': 'Organization', name: site.name, url: site.url },
+};
+
 const orgLd = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
@@ -289,7 +301,9 @@ const orgLd = {
   url: site.url,
   logo: site.logo,
   sameAs: site.sameAs,
-  founder: { '@type': 'Person', name: 'CozyCrypto' },
+  founder: site.founder || { '@type': 'Person', name: 'CozyCrypto' },
+  email: site.email,
+  address: site.address,
   description: 'Cozanet is a software and technology company building intelligent software products, digital platforms and infrastructure for the evolving digital economy. Its current flagship product, AEGIS, is a financial technology product focused on smart routing between digital assets and financial infrastructure.',
   disambiguatingDescription: 'Cozanet is a software and technology company. It is not a bank, payment processor, cryptocurrency exchange or financial services provider; AEGIS is one of its financial technology products and any regulated financial service is delivered through appropriately licensed partners.',
   knowsAbout: [
@@ -383,7 +397,7 @@ for (const [path, cfg] of [...Object.entries(routes), ...[...extraPages.keys()].
   const title = cfg.title;
   const desc = cfg.description;
   const canonical = path === '/' ? site.url + '/' : site.url + path;
-  const jsonLd = [orgLd, siteLd, breadcrumbLd(path, title)];
+  const jsonLd = [orgLd, personLd, siteLd, breadcrumbLd(path, title)];
   if (cfg.article) jsonLd.push(articleLd(cfg.article));
   if (path === '/aegis') jsonLd.push(aegisLd);
 
@@ -407,19 +421,23 @@ for (const [path, cfg] of [...Object.entries(routes), ...[...extraPages.keys()].
     <meta property="og:url" content="${canonical}" />
     <meta property="og:title" content="${esc(title)}" />
     <meta property="og:description" content="${esc(desc)}" />
-    <meta property="og:image" content="${site.logo}" />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content="${site.ogImage || site.logo}" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="en_NG" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="${site.twitter || '@cozycrypto_io'}" />
+    <meta name="twitter:creator" content="${site.twitter || '@cozycrypto_io'}" />
     <meta name="twitter:title" content="${esc(title)}" />
     <meta name="twitter:description" content="${esc(desc)}" />
-    <meta name="twitter:image" content="${site.logo}" />
+    <meta name="twitter:image" content="${site.ogImage || site.logo}" />
     ${jsonLd.map((ld) => `<script type="application/ld+json">${JSON.stringify(ld)}</script>`).join('\n    ')}
     ${prerenderCss}
   </head>
   <body>
-    <div id="root"><div style="background:#08090b;min-height:100vh"></div></div>
-    <noscript>
+    <div id="root">
       ${body}
-    </noscript>
+    </div>
     ${assetTags}
   </body>
 </html>

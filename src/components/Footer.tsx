@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Github, Twitter } from 'lucide-react';
+import { Github, Twitter, Linkedin } from 'lucide-react';
 
 function TelegramIcon({ size = 20 }: { size?: number }) {
   return (
@@ -14,6 +14,7 @@ const socialLinks = [
   { Icon: Twitter, href: 'https://x.com/CozyCrypto_io', label: 'X (Twitter)' },
   { Icon: TelegramIcon, href: 'https://t.me/CozanetOfficial', label: 'Telegram' },
   { Icon: Github, href: 'https://github.com/CozanetHQ', label: 'GitHub' },
+  { Icon: Linkedin, href: 'https://www.linkedin.com/in/cozy-crypto-aaaa87438', label: 'LinkedIn' },
 ];
 
 const footerLinks = {
@@ -93,7 +94,7 @@ export default function Footer() {
                       <a
                         href={link.href}
                         target="_blank"
-                        rel="noopener noreferrer"
+                        rel="me noopener noreferrer"
                         className="text-[0.875rem] text-coz-slate-light hover:text-white transition-colors duration-200 leading-relaxed"
                       >
                         {link.label}
@@ -121,13 +122,18 @@ export default function Footer() {
           <p className="text-[0.75rem] text-coz-slate">
             © 2026 Cozanet. All rights reserved.
           </p>
+          <p className="text-xs text-coz-slate mt-2">
+            Founded by <a href="https://x.com/CozyCrypto_io" rel="me noopener noreferrer" target="_blank" className="hover:text-white underline decoration-white/20">Cozy Crypto</a>
+            {' · '}Port Harcourt, Nigeria{' · '}CAC registration pending
+            {' · '}<a href="mailto:info@cozanet.net" className="hover:text-white underline decoration-white/20">info@cozanet.net</a>
+          </p>
           <div className="flex items-center gap-5">
             {socialLinks.map(({ Icon, href, label }) => (
               <a
                 key={label}
                 href={href}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="me noopener noreferrer"
                 className="text-coz-slate hover:text-white transition-colors duration-200"
                 aria-label={label}
               >

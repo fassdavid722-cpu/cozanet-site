@@ -78,12 +78,56 @@ const distribution = [
 ];
 
 const roadmap = [
-  { q: 'Q1 2025', title: 'AEGIS Core Launch', desc: 'Wallet infrastructure, payment processing, and business finance tools.' },
-  { q: 'Q2 2025', title: 'AI Financial Assistant', desc: 'Intelligent assistant for financial analysis and automated recommendations within AEGIS.' },
-  { q: 'Q3 2025', title: 'Multi-Rail Settlement', desc: 'Multi-rail settlement architecture supporting BNB Smart Chain and MST Blockchain, both live.' },
-  { q: 'Q4 2025', title: 'Developer Platform v2', desc: 'Enhanced APIs, new SDKs, webhook system, and developer dashboard.' },
-  { q: 'Q1 2026', title: 'Enterprise Suite', desc: 'Compliance tools, advanced reporting, multi-entity management, white-label solutions.' },
-  { q: 'Q2 2026', title: 'CZN Ecosystem', desc: 'Full token utility integration across all products, governance framework, ecosystem rewards.' },
+  {
+    status: 'LIVE',
+    title: 'Gateway-first architecture',
+    desc: 'Twenty service engines run behind a single gateway that handles authentication, rate limiting and routing. Identity, wallet, transfer, ledger, rates, payments, compliance, audit and portfolio engines are deployed and serving.',
+  },
+  {
+    status: 'LIVE',
+    title: 'Identity and wallets',
+    desc: 'AEGIS IDs, email verification, and wallet provisioning across BNB Smart Chain, Ethereum, Tron, Stellar, Bitcoin and Solana. Keys are sealed server-side in a vault and signing is delegated to the wallet service; users never handle a seed phrase.',
+  },
+  {
+    status: 'LIVE',
+    title: 'Transfers, swaps and ledger',
+    desc: 'Internal transfers, PancakeSwap V2 swaps on BNB Smart Chain, and double-entry ledger posting with on-chain confirmation polling.',
+  },
+  {
+    status: 'LIVE',
+    title: 'Developer surface',
+    desc: 'Public APIs through the gateway, shared and developer SDKs, documentation, and a live service registry that reports engine health.',
+  },
+  {
+    status: 'IN DEVELOPMENT',
+    title: 'Fiat payout corridors',
+    desc: 'Bank and mobile-money payout routes per country. Provider routes are modelled and a country must be chosen before any funding account exists, but no payout corridor is enabled yet. Corridor research and provider agreements are in progress.',
+  },
+  {
+    status: 'IN DEVELOPMENT',
+    title: 'Vault signing cutover',
+    desc: 'Moving all EVM signing into the vault so no other service can sign. The cutover is staged behind a feature flag and will be enabled only after production verification and a successful canary transfer.',
+  },
+  {
+    status: 'IN DEVELOPMENT',
+    title: 'Smart routing across rails',
+    desc: 'Selecting a settlement path by cost, speed, availability and provider status. The router is wired into the transfer path; its execution flag stays off until payout corridors are live.',
+  },
+  {
+    status: 'IN DEVELOPMENT',
+    title: 'CZN utility layer',
+    desc: 'Fee discounts and ecosystem rewards. Fee calculation and discount handling exist in the payment engine; the full utility layer and governance are not yet released.',
+  },
+  {
+    status: 'PLANNED',
+    title: 'Enterprise suite',
+    desc: 'Compliance tooling, multi-entity management, advanced reporting and white-label deployment.',
+  },
+  {
+    status: 'PLANNED',
+    title: 'Ecosystem governance',
+    desc: 'Progressive community participation in CZN governance, enabled once the utility layer is live.',
+  },
 ];
 
 export default function WhitepaperPage() {
@@ -325,12 +369,22 @@ export default function WhitepaperPage() {
       {/* 8. Roadmap */}
       <section className="bg-coz-surface py-section">
         <div className="max-w-content mx-auto px-6">
-          <SectionHeader label="8. Roadmap" headline="Building for the long term." />
+          <SectionHeader label="8. Roadmap" headline="What is live, what is being built, what is planned." />
           <div className="mt-12 space-y-3">
             {roadmap.map((r) => (
-              <ScrollReveal key={r.q}>
+              <ScrollReveal key={r.title}>
                 <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6 bg-white border border-coz-border rounded-xl px-6 py-5">
-                  <span className="text-[0.8125rem] font-semibold text-coz-gold-dark w-24 shrink-0">{r.q}</span>
+                  <span
+                    className={`text-[0.6875rem] font-semibold tracking-[0.06em] px-3 py-1.5 rounded-pill w-36 shrink-0 text-center border ${
+                      r.status === 'LIVE'
+                        ? 'bg-emerald-50 text-emerald-700 border-emerald-200'
+                        : r.status === 'IN DEVELOPMENT'
+                          ? 'bg-amber-50 text-amber-700 border-amber-200'
+                          : 'bg-coz-surface text-coz-slate border-coz-border'
+                    }`}
+                  >
+                    {r.status}
+                  </span>
                   <h4 className="text-h4 text-coz-black sm:w-64 shrink-0">{r.title}</h4>
                   <p className="text-[0.9375rem] text-coz-slate">{r.desc}</p>
                 </div>
@@ -369,7 +423,7 @@ export default function WhitepaperPage() {
                 CZN is a utility token. It is not a security, equity, or debt instrument, and holding CZN does not entitle the holder to profits, dividends, or ownership in Cozanet. The value of CZN may fluctuate significantly and holders may lose some or all of their value. Never acquire CZN with funds you cannot afford to lose.
               </p>
               <p className="text-[0.9375rem] text-coz-slate leading-relaxed">
-                Roadmap items, timelines, and figures in this document are forward-looking statements and subject to change based on technical, regulatory, and market conditions. Token supply, distribution, and specification details are accurate as of the publish date above and are superseded by the live CZN token page and any official transparency report in case of conflict.
+                Roadmap items and figures in this document are forward-looking statements and subject to change based on technical, regulatory, and market conditions. Token supply, distribution, and specification details are accurate as of the publish date above and are superseded by the live CZN token page and any official transparency report in case of conflict.
               </p>
             </div>
           </ScrollReveal>
